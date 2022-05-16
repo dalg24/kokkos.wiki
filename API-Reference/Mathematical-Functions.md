@@ -48,7 +48,7 @@ reader to cppreference.com for the synopsis of each individual function.
 
 ~~_`func`_~~ denotes functions that are currently not provided by Kokkos
 
-_`func`_\* denotes functions not available with the SYCL backend
+_`func*`_ denotes functions not available with the SYCL backend
 
 **Basic operations**
 [`abs`](https://en.cppreference.com/w/cpp/numeric/math/fabs)
@@ -107,7 +107,7 @@ _`func`_\* denotes functions not available with the SYCL backend
 [`round`](https://en.cppreference.com/w/cpp/numeric/math/round) (since 4.0)
 [~~`lround`~~](https://en.cppreference.com/w/cpp/numeric/math/round)
 [~~`llround`~~](https://en.cppreference.com/w/cpp/numeric/math/round)
-[`nearbyint`\*](https://en.cppreference.com/w/cpp/numeric/math/nearbyint)
+[`nearbyint*`](https://en.cppreference.com/w/cpp/numeric/math/nearbyint)
 [~~`rint`~~](https://en.cppreference.com/w/cpp/numeric/math/rint)
 [~~`lrint`~~](https://en.cppreference.com/w/cpp/numeric/math/rint)
 [~~`llrint`~~](https://en.cppreference.com/w/cpp/numeric/math/rint)
